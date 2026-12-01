@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="290" viewBox="0 0 720 290" role="img" aria-labelledby="title desc">
+<title id="title">Public GitHub snapshot</title>
+<desc id="desc">Public repositories, followers, stars and primary languages of original repositories.</desc>
+<rect x="1" y="1" width="718" height="288" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
+<g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">
+<text x="28" y="37" font-size="19" font-weight="700" fill="#0969da">GitHub at a glance</text>
+<text x="28" y="82" font-size="27" font-weight="700" fill="#1f2328">37</text>
+<text x="28" y="104" font-size="12" fill="#57606a">Original public repos</text>
+<text x="270" y="82" font-size="27" font-weight="700" fill="#1f2328">32</text>
+<text x="270" y="104" font-size="12" fill="#57606a">Followers</text>
+<text x="478" y="82" font-size="27" font-weight="700" fill="#1f2328">1</text>
+<text x="478" y="104" font-size="12" fill="#57606a">Stars on original repos</text>
+<text x="28" y="145" font-size="14" font-weight="600" fill="#1f2328">Primary language by repository</text>
+<text x="28" y="169" font-size="12" fill="#1f2328">JavaScript</text>
+<rect x="145" y="159" width="370" height="10" rx="5" fill="#0891b2"/>
+<text x="535" y="169" font-size="12" fill="#57606a">12</text>
+<text x="28" y="190" font-size="12" fill="#1f2328">HTML</text>
+<rect x="145" y="180" width="246" height="10" rx="5" fill="#0891b2"/>
+<text x="535" y="190" font-size="12" fill="#57606a">8</text>
+<text x="28" y="211" font-size="12" fill="#1f2328">Python</text>
+<rect x="145" y="201" width="215" height="10" rx="5" fill="#0891b2"/>
+<text x="535" y="211" font-size="12" fill="#57606a">7</text>
+<text x="28" y="232" font-size="12" fill="#1f2328">TypeScript</text>
+<rect x="145" y="222" width="123" height="10" rx="5" fill="#0891b2"/>
+<text x="535" y="232" font-size="12" fill="#57606a">4</text>
+<text x="28" y="253" font-size="12" fill="#1f2328">C#</text>
+<rect x="145" y="243" width="30" height="10" rx="5" fill="#0891b2"/>
+<text x="535" y="253" font-size="12" fill="#57606a">1</text>
+</g></svg>
