@@ -31,7 +31,7 @@
 </a>
 
 <div>
-  Hello! I'm <b>Luis Renan Pavanello</b>, a Full-Stack Software Developer with over 7 years of experience, based in Asunción, Paraguay. I specialize in creating robust and scalable solutions using technologies like <b>TypeScript, Node.js, NestJS, PHP, Laravel, Python, Django, React, PostgreSQL, Docker, and Kubernetes</b>. My passion lies in leveraging technology to innovate and solve complex challenges through agile development practices.
+  Hello! I'm <b>Luis Renan Pavanello</b>, a Full-Stack Software Developer with over 9 years of experience. I specialize in creating robust and scalable solutions using technologies like <b>TypeScript, Node.js, NestJS, PHP, Laravel, Python, Django, React, PostgreSQL, Docker, and Kubernetes</b>. My passion lies in leveraging technology to innovate and solve complex challenges through agile development practices.
 </div>
 
 <br>
