@@ -30,6 +30,11 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Lato&weight=500&size=16&pause=1000&color=00FF00&width=500&lines=I+can+do+all+this+through+him+who+gives+me+strength" alt="Typing SVG" />
 </a>
 
+<!-- Christmas -->
+<p align="center">
+  <img src="assets/christmas.gif" width="860" alt="A Christmas scene made entirely of text, with blinking code, falling symbols and binary trees. Merry Christmas!" />
+</p>
+
 <div>
   Hello! I'm <b>Luis Renan Pavanello</b>, a Full-Stack Software Developer with over 9 years of experience. I specialize in creating robust and scalable solutions using technologies like <b>TypeScript, Node.js, NestJS, PHP, Laravel, Python, Django, React, PostgreSQL, Docker, and Kubernetes</b>. My passion lies in leveraging technology to innovate and solve complex challenges through agile development practices.
 </div>
